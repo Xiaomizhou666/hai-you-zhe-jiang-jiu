@@ -1,0 +1,10 @@
+{
+  "name": "hai-you-zhe-jiang-jiu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node --test --test-isolation=none"
+  },
+  "engines": { "node": ">=24" }
+}

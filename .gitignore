@@ -1,0 +1,51 @@
+# Local tools, agent settings and working copies
+/.tools/
+/.agents/
+/.box-agent*/
+/AGENTS.md
+/scripts/zhihu.ps1
+/work/
+node_modules/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
+
+# Credentials, including generated deployment credentials
+.env
+.env.*
+!.env.example
+.secrets/
+aiworks-owner.json
+
+# Reference downloads, design sources and presentation drafts
+/resources/
+/assets/
+/docs/*
+!/docs/设计总结素材/
+/docs/设计总结素材/*
+!/docs/设计总结素材/fruit-home.jpg
+!/docs/设计总结素材/fruit-first-result.png
+!/docs/设计总结素材/fruit-follow-result.png
+!/docs/设计总结素材/home-four-scenes.jpg
+
+# Only these two generated posters are required by the homepage
+/outputs/*
+!/outputs/homepage-b-preview/
+/outputs/homepage-b-preview/*
+!/outputs/homepage-b-preview/media/
+/outputs/homepage-b-preview/media/*
+!/outputs/homepage-b-preview/media/desktop.jpg
+!/outputs/homepage-b-preview/media/mobile.jpg
+
+# Keep video files local
+*.mp4
+*.m4v
+*.mov
+*.webm
+*.avi
+*.mkv
+*.wmv
+*.mpeg
+*.mpg
+*.m2ts

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f0">
+  <title>还有这讲究!？</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="brand"><img class="brand-mark" src="./favicon.svg" alt="">还有这讲究!？</span>
+      <span class="attribution">经验来自<strong>知乎</strong></span>
+    </div>
+  </header>
+  <main>
+    <noscript>请开启 JavaScript 以搜索和展开知乎经验。</noscript>
+    <section id="start-screen" aria-labelledby="start-title">
+      <div class="hero">
+        <div>
+          <h1 id="start-title">你正准备<span class="keep">做什么？</span></h1>
+          <p class="intro">生活里这些坑，原来知乎上早有人踩过。</p>
+        </div>
+        <div class="paper-mark" aria-hidden="true"><i></i><b></b></div>
+      </div>
+      <form id="plan-form" class="input-card" autocomplete="off">
+        <label for="plan">写下你的计划</label>
+        <textarea id="plan" name="plan" rows="3" maxlength="300" required placeholder="你正准备做什么？"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="primary plan-submit">
+            <i aria-hidden="true"></i>
+            <span class="submit-label">
+              <span>找找讲究</span>
+              <span class="busy-label">正在找</span>
+              <span class="busy-label reassurance" aria-hidden="true">别着急</span>
+            </span>
+          </button>
+        </div>
+        <p class="feedback error" id="start-error" role="alert"></p>
+      </form>
+      <p class="feedback" id="start-status" role="status"></p>
+      <div class="samples" aria-label="示例计划">
+        <span>也可以试试</span>
+        <button type="button" class="sample" data-plan="我想网购一条牛仔裤">网购牛仔裤</button>
+        <button type="button" class="sample" data-plan="我明天搬家">明天搬家</button>
+      </div>
+    </section>
+    <section id="result-screen" aria-labelledby="result-title" hidden></section>
+  </main>
+</body>
+</html>
