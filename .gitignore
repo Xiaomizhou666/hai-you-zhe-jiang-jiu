@@ -38,7 +38,7 @@ aiworks-owner.json
 !/outputs/homepage-b-preview/media/desktop.jpg
 !/outputs/homepage-b-preview/media/mobile.jpg
 
-# Keep video files local
+# Keep production and preview videos local
 *.mp4
 *.m4v
 *.mov
@@ -49,3 +49,7 @@ aiworks-owner.json
 *.mpeg
 *.mpg
 *.m2ts
+
+# Published GitHub Pages player and final narrated video
+!/docs/index.html
+!/docs/demo.mp4
